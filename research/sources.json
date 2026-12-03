@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "Cafe Du Monde カフェ デュ モンド｜ 梅小路 カジュアルフレンチ",
+    "weeklyHours": {
+      "日曜日の営業時間": "11:00-22:00",
+      "月曜日の営業時間": "11:00-22:00",
+      "火曜日の営業時間": "",
+      "水曜日の営業時間": "11:00-22:00",
+      "木曜日の営業時間": "11:00-22:00",
+      "金曜日の営業時間": "11:00-22:00",
+      "土曜日の営業時間": "11:00-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=18062394253881384192"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=18062394253881384192",
+    "https://www.hotel-emion.jp/kyoto_sc/shopguide/post-11.html",
+    "https://www.hotpepper.jp/strJ004421862/"
+  ],
+  "photoSource": {
+    "folder": "1xy321pOQ3B3h8A--ixi3nHUaug2gMC8T",
+    "hero": {
+      "driveId": "1NK4M1kwbNy5tgP2GvLHksqGRcmul5qsR",
+      "title": "IMG_1284.PNG",
+      "width": 1179,
+      "height": 648
+    },
+    "detail": {
+      "driveId": "1GOQxmXRMqB1d_mpV1fLqMwq3qZdo5Bta",
+      "title": "IMG_1287.PNG",
+      "width": 1179,
+      "height": 651
+    }
+  },
+  "omissions": [
+    "ホテル公式は昼11〜15/カフェ15〜17/夜17〜22、予約公式は昼11〜14:30/カフェ14:30〜16:30/夜17〜21で相違。営業時間は掲載保留、Googleで確定要。",
+    "席数40対34の相違があり省略。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
